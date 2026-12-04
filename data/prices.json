@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-03T12:33+00:00",
- "errors": [
-  "Samsung Odyssey G60SF / Check24: 403 Client Error: Forbidden for url: https://preisvergleich.check24.de/ul/gaming-monitore/1CU1CSNX6RC0F-samsung-odyssey-g60sf-27-zoll-oled-gaming-monitor-mit-2560-x-1440-pixeln-500-hz-003-ms-reaktionszeit-nvidia-g-sync-amd-freesync-premium-pro-glare-free.html"
- ],
+ "updated": "2026-12-04T05:59+00:00",
+ "errors": [],
  "monitors": [
   {
    "id": "g60sf",
@@ -186,6 +184,10 @@
     [
      "2026-12-03",
      539.0
+    ],
+    [
+     "2026-12-04",
+     539.0
     ]
    ],
    "Check24": [
@@ -332,6 +334,10 @@
     [
      "2026-12-03",
      553.52
+    ],
+    [
+     "2026-12-04",
+     558.61
     ]
    ],
    "Amazon": [
@@ -490,6 +496,10 @@
     [
      "2026-12-03",
      669.0
+    ],
+    [
+     "2026-12-04",
+     669.0
     ]
    ]
   },
@@ -645,6 +655,10 @@
     ],
     [
      "2026-12-03",
+     675.9
+    ],
+    [
+     "2026-12-04",
      675.9
     ]
    ]
